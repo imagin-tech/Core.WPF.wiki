@@ -1,1 +1,1 @@
-Welcome to the Core.WPF wiki!
+Welcome to the wiki!
