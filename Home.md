@@ -19,4 +19,10 @@ To get started, [download the source on GitHub](https://github.com/imagin-tech/C
 > 1. Run the command `Install-Package Imagin.Core.WPF -Version *.0.0`.
 
 # Usage
-Reference the project using the namespace prefix `Imagin.Core`. In XAML, specify the _xmlns_ `http://imagin.tech/imagin/wpf`.
+Reference the project using the namespace prefix
+
+    Imagin.Core
+
+In XAML, reference
+
+    http://imagin.tech/imagin/wpf
